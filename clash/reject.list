@@ -5,4 +5,4 @@ DOMAIN-SUFFIX,ad.qznovelvod.com
 
 # 微信视频号新增
 DOMAIN-WILDCARD,finder??.video.qq.com
-#DOMAIN-SUFFIX,finderad.video.qq.com
+# DOMAIN-SUFFIX,finderad.video.qq.com
