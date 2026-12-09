@@ -7,3 +7,8 @@ DOMAIN-SUFFIX,ad.qznovelvod.com
 # DOMAIN-SUFFIX,finderad.video.qq.com
 DOMAIN-WILDCARD,finder*.video.qq.com
 DOMAIN-WILDCARD,*.finder*.video.qq.com
+
+# 京东 App 开屏广告
+DOMAIN,+.dns.jd.com
+DOMAIN,+.ads-img-x.jd.com
+DOMAIN,+.ads-video-x.jd.com
