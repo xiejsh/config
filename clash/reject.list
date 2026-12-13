@@ -6,7 +6,7 @@ DOMAIN-SUFFIX,ad.qznovelvod.com
 # 微信视频号
 # DOMAIN-SUFFIX,finderad.video.qq.com
 DOMAIN-WILDCARD,finder*.video.qq.com
-DOMAIN-WILDCARD,*.finder*.video.qq.com
+# DOMAIN-WILDCARD,*.finder*.video.qq.com
 
 # 京东 App 开屏广告
 DOMAIN-SUFFIX,dns.jd.com
